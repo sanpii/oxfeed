@@ -11,7 +11,7 @@ rust-version = "1.91"
 
 [workspace.dependencies]
 base64 = "0.23"
-feed-rs = { git = "https://github.com/feed-rs/feed-rs.git", branch = "3.1.0-dev" }
+feed-rs = "3.1"
 gloo = "0.13"
 log = "0.4"
 opml = "1.0"
