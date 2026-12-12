@@ -8,6 +8,7 @@ mod humantime;
 mod location;
 
 pub(crate) mod components;
+pub(crate) mod cookies;
 
 pub(crate) use action::Action;
 pub(crate) use alert::Alert;

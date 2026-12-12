@@ -14,10 +14,13 @@ serde_json.workspace = true
 sha2.workspace = true
 urlencoding = "2.0"
 wasm-bindgen = "0.2"
-wasm-cookies = "0.2"
 wasm-logger = "0.2"
 yew-callback = "0.2"
 yew-router = "0.20"
+
+[dependencies.cookie]
+version = "0.19.0-rc.0"
+features = ["percent-encode"]
 
 [dependencies.elephantry-extras]
 workspace = true
@@ -55,7 +58,7 @@ features = ["v4", "js"]
 
 [dependencies.web-sys]
 version = "0.3"
-features = ["Document", "HtmlDocument", "Performance", "Selection", "Touch", "TouchEvent", "TouchList", "VisibilityState"]
+features = ["CookieInit", "CookieStore", "Document", "HtmlDocument", "Performance", "Selection", "Touch", "TouchEvent", "TouchList", "VisibilityState"]
 
 [dependencies.yew]
 version = "0.23"
